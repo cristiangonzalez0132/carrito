@@ -1,11 +1,17 @@
 body {
-  background-image: url("img/fondo-difuminado.jpg");
+  background-image: url("../img/fondo-difuminado.jpg");
   background-size: cover;
   background-repeat: no-repeat;
   background-attachment: fixed;
   font-family: 'Montserrat', Arial, sans-serif;
-  color: #f5f5f5;
+  color: $texto-claro;
   line-height: 1.5;
+}
+
+/* TITULOS GENERALES */
+h1 {
+  color: $color-dorado;
+  text-shadow: 0 0 10px black;
 }
 
 h2 {
@@ -22,6 +28,15 @@ h4 {
   color: $color-dorado;
 }
 
+/* TEXTO GENERAL (FIX BOOTSTRAP) */
+p,
+span,
+li,
+label {
+  color: $texto-claro;
+}
+
+/* SECCIONES */
 section {
   margin-bottom: 35px;
 }

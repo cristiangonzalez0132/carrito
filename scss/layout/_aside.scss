@@ -1,0 +1,21 @@
+aside {
+  h2 {
+    color: $color-bordo;
+    font-weight: 700;
+    text-shadow: 0 0 6px black;
+  }
+
+  .list-group-item {
+    background-color: transparent;
+    color: $color-bordo;
+    font-weight: 700;
+    border-left: 4px solid $color-bordo;
+    transition: $transicion;
+
+    &:hover {
+      background-color: rgba(70, 1, 1, 0.25);
+      color: white;
+      cursor: pointer;
+    }
+  }
+}
